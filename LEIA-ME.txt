@@ -1,0 +1,24 @@
+COMO GERAR O APK (sem instalar nada no PC)
+1. Crie conta gratuita em github.com e um repositório novo (privado serve).
+2. Envie TODOS os arquivos desta pasta (incluindo a pasta oculta .github) para o repositório.
+3. Aba "Actions" > "Build APK" > "Run workflow". Espere uns 5 min.
+4. Baixe o artefato "ficha-treino-apk", extraia o app-debug.apk e instale no celular
+   (permita "instalar apps desconhecidos").
+5. Ao abrir o app pela primeira vez, permita as notificações.
+No Samsung: Configurações > Apps > Ficha de Treino > Bateria > "Sem restrições",
+para o alarme tocar com o app fechado.
+
+NOVO NO APP: ✏️ Editar este dia, 📚 Banco de exercícios e 🤖 Ficha por IA
+(copie o prompt, cole na IA que preferir, cole o código que ela devolver e importe).
+
+ALARME NÃO TOCA? Toque em "🔔 Testar alarme", saia do app e espere 10 s.
+Confira: Notificações do app ligadas; "Alarmes e lembretes" permitido; Bateria > Sem restrições;
+modo Não Perturbe desligado. Antes de reinstalar o APK novo, use "Mostrar ficha atual" e copie o código
+(o Android pode exigir desinstalar o app antigo, e isso apaga as edições).
+
+IPHONE (.ipa): aba Actions > "Build IPA (iPhone)" > Run workflow. Baixe o ficha-treino.ipa e instale com
+Sideloadly ou AltStore (no computador, com cabo e Apple ID). Com Apple ID gratuito dura 7 dias.
+FOTOS: botão "📷 Fotos" > Importar fotos. O nome do arquivo = nome do exercício (ver lista-de-exercicios.txt).
+
+BIBLIOTECA: em "📚 Banco" toque em "Importar biblioteca" para adicionar os exercícios em português ao seu banco.
+Ao editar um dia, o campo de adicionar exercício já sugere os nomes da biblioteca.
